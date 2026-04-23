@@ -1,0 +1,9 @@
+export { default as HeroSection } from "./components/HeroSection";
+export { default as BrandsSection } from "./components/BrandsSection";
+export { default as ServicesSection } from "./components/ServicesSection";
+export { default as ServiceAreaSection } from "./components/ServiceAreaSection";
+export { default as ProcessSection } from "./components/ProcessSection";
+export { default as LatestJobsSection } from "./components/LatestJobsSection";
+export { default as BlogSection } from "./components/BlogSection";
+export { default as TestimonialsSection } from "./components/TestimonialsSection";
+export { default as FaqSection } from "./components/FaqSection";

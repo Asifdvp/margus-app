@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Colors */
+  --color-primary: #5723FF;
+  --color-primary-hover: #4518e0;
+  --color-black: #141414;
+  --color-white: #FFFFFF;
+  --color-light-grey: #F6F6F6;
+  --color-dark-grey: #CCCCCC;
+  --color-text-secondary: #535756;
+  --color-text-grey: #757B7A;
+  --color-badge-yellow: #FFBF3D;
+  --color-badge-teal: #00C2A8;
+  --color-badge-orange: #FF7549;
+  --color-dark-card: #32313B;
+  --color-dark-bg: #242424;
+
+  /* Typography */
+  --font-heading: var(--font-work-sans), 'Work Sans', sans-serif;
+  --font-body: var(--font-manrope), 'Manrope', sans-serif;
+
+  /* Font sizes */
+  --text-h1: 4.5rem;
+  --text-h1--line-height: 1.1;
+  --text-h2: 3.5rem;
+  --text-h2--line-height: 1.15;
+  --text-h3: 2rem;
+  --text-h3--line-height: 1.25;
+  --text-h4: 1.5rem;
+  --text-h4--line-height: 1.3;
+  --text-body-l: 1.125rem;
+  --text-body-l--line-height: 1.75rem;
+  --text-body-m: 1rem;
+  --text-body-m--line-height: 1.5rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  color: var(--color-black);
+  background: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
 }
